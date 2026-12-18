@@ -4,7 +4,7 @@
  */
 
 /** O número no formato do WhatsApp: país, DDD e número, sem sinais. */
-export const whatsappNumero = '5511921572675'
+export const whatsappNumero = '5511968671127'
 
 /**
  * Monta um link de WhatsApp com a mensagem já escrita.
@@ -35,16 +35,16 @@ export const site = {
     href: 'mailto:astrosolucoestech@gmail.com',
   },
   phone: {
-    label: '(11) 92157-2675',
+    label: '(11) 96867-1127',
     href: `tel:+${whatsappNumero}`,
   },
   whatsapp: {
-    label: '(11) 92157-2675',
+    label: '(11) 96867-1127',
     href: whatsappLink(whatsappConvite),
   },
   instagram: {
-    label: '@astros.solucoes',
-    href: 'https://www.instagram.com/astros.solucoes',
+    label: '@_astrosolucoes',
+    href: 'https://www.instagram.com/_astrosolucoes',
   },
   hours: 'Atendimento 24h — equipe das 8h às 21h e plantão para urgências no restante',
   city: 'São Paulo, Brasil',
