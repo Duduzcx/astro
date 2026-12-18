@@ -24,7 +24,7 @@ type Project = {
   shot: string
 }
 
-const projects: readonly Project[] = [
+const projects: readonly Project[] = [ { name: 'CRM Astro', sector: 'CRM com IA', year: '2026', summary: 'Nosso CRM para quem vende pelo WhatsApp: a IA atende o lead na hora, a roleta distribui entre a equipe e o funil, a agenda e as vendas ficam num painel só. Nasceu dentro de uma imobiliária e roda todo dia.', highlight: '24h', highlightLabel: 'lead atendido pela IA no WhatsApp, a qualquer hora', stack: ['Next.js', 'IA no WhatsApp', 'Funil + roleta', 'App Android'], url: 'https://astroimob.vercel.app', domain: 'astroimob.vercel.app', shot: '/media/projects/astro-crm.svg' },
   {
     name: 'Compromisso',
     sector: 'Educação',
@@ -93,7 +93,7 @@ export function Projects() {
 
         <Reveal delay={0.14}>
           <p className="mt-6 max-w-xl text-ash">
-            Um cursinho com portal do aluno e uma estética automotiva com agenda própria. Os dois
+            O nosso CRM com IA no WhatsApp, um cursinho com portal do aluno e uma estética automotiva com agenda própria. Todos
             estão publicados e rodando — clique e navegue. Aqui só entra projeto real, com nome
             autorizado pelo cliente.
           </p>
